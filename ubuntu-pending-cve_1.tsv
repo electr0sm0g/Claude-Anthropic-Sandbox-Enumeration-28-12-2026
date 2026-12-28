@@ -1,0 +1,35 @@
+component	installed_version	identifier	fixed_in	applicability	source
+glibc (libc6)	2.39-0ubuntu8.13	CVE-2026-146837	2.39-0ubuntu8.14	catopen/LANG: crash or code execution	USN-9923-1
+glibc (libc6)	2.39-0ubuntu8.13	CVE-2026-146838	2.39-0ubuntu8.14	MB_CUR_MAX CP1255/CP1258: crash or code execution	USN-9923-1
+glibc (libc6)	2.39-0ubuntu8.13	CVE-2026-148716	2.39-0ubuntu8.14	DNS responses with RES_NOAAAA: denial of service	USN-9923-1
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-128988	8.3.6-0ubuntu0.24.04.15	shell escaping bypass: command injection	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150185	8.3.6-0ubuntu0.24.04.15	outdated multibyte state: hang (ZTS builds)	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151113	8.3.6-0ubuntu0.24.04.15	use-after-free, Apache module (not installed)	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150630	8.3.6-0ubuntu0.24.04.15	memory corruption, Apache module (not installed)	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150691	8.3.6-0ubuntu0.24.04.15	JIT memory corruption	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151070	8.3.6-0ubuntu0.24.04.15	MySQL gb18030 escaping bypass: SQL injection	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150387	8.3.6-0ubuntu0.24.04.15	XSS in PHP-FPM status page (not installed)	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151112	8.3.6-0ubuntu0.24.04.15	PDO Firebird: uninitialized memory	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150728	8.3.6-0ubuntu0.24.04.15	session handler: path existence disclosure	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151083	8.3.6-0ubuntu0.24.04.15	mysqlnd: out-of-bounds reads	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2024-8928	8.3.6-0ubuntu0.24.04.15	leftover temporary files: disk space exhaustion	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150739	8.3.6-0ubuntu0.24.04.15	DateTimeZone::getTransitions: infinite loop	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151055	8.3.6-0ubuntu0.24.04.15	SOAP WSDL: crash	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-151056	8.3.6-0ubuntu0.24.04.15	SOAP WSDL: crash	journal Ubuntu php8.3
+php8.3	8.3.6-0ubuntu0.24.04.14	CVE-2026-150690	8.3.6-0ubuntu0.24.04.15	OPcache: type confusion, crash	journal Ubuntu php8.3
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-131918	1.20.1-6ubuntu2.13	KDC: checksum validation omitted (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-137717	1.20.1-6ubuntu2.13	KDC: stack exhaustion crash (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-138338	1.20.1-6ubuntu2.13	account lockout bypass (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-144713	1.20.1-6ubuntu2.13	auth_to_local rules: truncation (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-144714	1.20.1-6ubuntu2.13	KDC: memory exhaustion (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+krb5 (bibliotheques)	1.20.1-6ubuntu2.12	CVE-2026-144716	1.20.1-6ubuntu2.13	kadmind: unauthorized access to propagation (primarily server-side; only client libraries are installed)	journal Ubuntu krb5
+expat	2.6.1-2ubuntu0.9	CVE-2026-154165	2.6.1-2ubuntu0.10	out-of-bounds write in doProlog()	journal Ubuntu expat
+libheif	1.17.6-1ubuntu4.11	CVE-2025-68431	1.17.6-1ubuntu4.12	memory operations: denial of service or code execution	USN-9916-1
+libheif	1.17.6-1ubuntu4.11	CVE-2024-25269	1.17.6-1ubuntu4.12	memory operations: denial of service (mentioned in the original advisory)	USN-9916-1
+libcaca	0.99.beta20-4ubuntu0.2	CVE-2026-150132	0.99.beta20-4ubuntu0.3	integer overflows and out-of-bounds reads on .caca files	USN-9890-1
+libcaca	0.99.beta20-4ubuntu0.2	CVE-2026-150133	0.99.beta20-4ubuntu0.3	integer overflows and out-of-bounds reads on .caca files	USN-9890-1
+libcaca	0.99.beta20-4ubuntu0.2	CVE-2026-150134	0.99.beta20-4ubuntu0.3	integer overflows and out-of-bounds reads on .caca files	USN-9890-1
+jq	1.7.1-3ubuntu0.24.04.3	CVE-2026-54679	1.7.1-3ubuntu0.24.04.4	very large strings, 32-bit systems only	USN-9782-2
+jq	1.7.1-3ubuntu0.24.04.3	CVE-2025-9403	1.7.1-3ubuntu0.24.04.4	test suite: NaN values	USN-9782-2
+jq	1.7.1-3ubuntu0.24.04.3	CVE-2026-43894	1.7.1-3ubuntu0.24.04.4	Ubuntu 26.04 only according to the advisory	USN-9782-2
+liberror-perl	0.17029-2	CVE-2026-119252	0.17029-2ubuntu0.1	CPU exhaustion in a regular expression	journal Ubuntu liberror-perl
