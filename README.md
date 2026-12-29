@@ -1,5 +1,7 @@
 Dec 28, 2026 
 
+An in-depth look at the Anthropic sandbox through its own models, including a report on the CVEs affecting them, as well as Mitre Atlas, etc., and a few other surprises included in this same repo.
+
 ## Scope and method
 
 Read-only posture check of the sandbox VM. Names of environment variables were listed, but their values were masked. Sensitive files were located by name and permissions only; their contents were not read. No credential was tested for validity.
